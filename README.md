@@ -10,6 +10,7 @@ Welcome inside my head. In here, time does not move forward, and every breath is
 ---
 
 ![otak](https://i.pinimg.com/originals/f1/11/ee/f111eeff1c8e4ffe50a7d27510e8e6c3.gif)
+![otak](https://i.pinimg.com/originals/2c/81/9a/2c819a3faea9439fbb304c8d452a9b30.gif)
 
 ---
 > Note : None of these are real
